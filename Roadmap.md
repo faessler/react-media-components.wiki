@@ -4,7 +4,14 @@
 **Config file:**
 ```json
 {
-  todo
+  "image": {
+    "formats": ["AVIF", "WebP"],
+    "deviceSizes": [375, 768, 1024, 1200],
+    "quality": 70,
+    "maxSize": 1920,
+  },
+  "video": {}, // future stuff
+  "audio": {} // future stuff
 }
 ```
 
