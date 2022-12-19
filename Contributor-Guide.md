@@ -14,6 +14,7 @@ It's important because we autogenerate our [CHANGELOG.md](https://github.com/fae
 ## Creating a release (maintainers only)
 To create a release follow the following steps:
 1. Checkout locally the branch you want to release from
+1. Run `git pull`!!!
 1. Run `npm run release:[major|minor|patch]` depending on the changes
 1. Check if the [GitHub action](https://github.com/faessler/react-media-components/actions) runs properly without any errors
 1. Check if the package gets published to the [npm registry](https://www.npmjs.com/package/react-media-components) correctly
