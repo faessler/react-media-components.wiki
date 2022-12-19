@@ -6,9 +6,14 @@
 {
   "image": {
     "formats": ["AVIF", "WebP"],
-    "deviceSizes": [375, 768, 1024, 1200],
+    "sizes": {
+      "0": "414", // screens from 0px to 414px will have image of 414px
+      "414": "768", // screens from 414px to 768px will have image of 768px
+      "768": "1024", // screens from 768px to 1024px will have image of 1024px
+      "1024": "1200", // screens from 1024px to 1200px will have image of 1200px
+      "1200": "1920" // screens from 1200px to ∞px will have image of 1920px
+    },
     "quality": 70,
-    "maxSize": 1920,
   },
   "video": {}, // future stuff
   "audio": {} // future stuff
